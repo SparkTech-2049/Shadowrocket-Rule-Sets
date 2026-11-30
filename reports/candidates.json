@@ -9,13 +9,13 @@
       "path": "Clash/ProxyGFWlist.list",
       "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyGFWlist.list",
       "format": "shadowrocket-rule-list",
-      "inputSha256": "313eea5e0fb23e8bc97c574d4d4d43a1fb6c0ee0e84c4460565da07780d07704",
-      "lastRuleChange": "2026-11-21T15:29:27Z",
+      "inputSha256": "f4aa8426047df7b13947b998a83557aecb761937274424933848722f9f787534",
+      "lastRuleChange": "2026-11-28T04:02:58Z",
       "sources": [],
       "coverage": {
-        "inputCount": 7198,
+        "inputCount": 7201,
         "conflictsWithDirect": 24,
-        "alreadyCoveredOrRedundant": 6972,
+        "alreadyCoveredOrRedundant": 6975,
         "additionalRules": 202,
         "examples": [
           "DOMAIN,api.groq.com",
@@ -57,8 +57,8 @@
       "path": "sr_proxy_list.module",
       "url": "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module",
       "format": "shadowrocket-conf",
-      "inputSha256": "12cb0be88386aa43b9b946341ba05aca286a0fce59056475e34a2accb9bc59d0",
-      "lastRuleChange": "2026-11-23T03:01:11Z",
+      "inputSha256": "1205eae1382d8be81986195c12689296768d778c525b6c0a4982f4aab3d2775c",
+      "lastRuleChange": "2026-11-30T03:42:28Z",
       "sources": [
         "crazy-max/windowsspyblocker",
         "felixonmars/dnsmasq-china-list",
@@ -67,10 +67,10 @@
         "v2fly/domain-list-community"
       ],
       "coverage": {
-        "inputCount": 27296,
+        "inputCount": 27319,
         "conflictsWithDirect": 79,
-        "alreadyCoveredOrRedundant": 7113,
-        "additionalRules": 20104,
+        "alreadyCoveredOrRedundant": 7117,
+        "additionalRules": 20123,
         "examples": [
           "DOMAIN,1password.drift.click",
           "DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net",
