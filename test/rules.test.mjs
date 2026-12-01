@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
-import { extractRules, hash, isStale, mergeRules, normalizeRule, renderRules } from '../scripts/rules.mjs';
+import { covers, exceedsReleaseLoss, extractRules, hash, isStale, mergeRules, normalizeRule, renderRules } from '../scripts/rules.mjs';
 
 test('reads routing rules from the proxy section only and rejects broad or unsafe rule types', () => {
   const input = `[General]
@@ -56,4 +56,25 @@ test('maintains the local safety net when upstreams are excluded', async () => {
   for (const domain of ['youtube.com', 'github.com', 'tiktok.com', 'telegram.org']) {
     assert(result.own.includes(`DOMAIN-SUFFIX,${domain}`));
   }
+});
+
+test('later suffix covers earlier domains without widening precise local CN exceptions', () => {
+  const inputs = [
+    { rules: ['DOMAIN,x.foo.example', 'DOMAIN-SUFFIX,bar.foo.example', 'DOMAIN,b.example.cn'] },
+    { rules: ['DOMAIN-SUFFIX,foo.example'] },
+  ];
+  const result = mergeRules([], ['DOMAIN,a.example.cn'], inputs);
+  assert.deepEqual(result.proxy.map(source => source.rules), [[], ['DOMAIN-SUFFIX,foo.example']]);
+  const published = new Set([...result.own, ...result.proxy[1].rules]);
+  assert(covers(published, 'DOMAIN,x.foo.example'));
+  assert(covers(published, 'DOMAIN,a.example.cn'));
+  assert(!covers(published, 'DOMAIN,b.example.cn'));
+});
+
+test('blocks retirement and coverage swaps, permitting first builds and exactly 20% loss', () => {
+  assert(exceedsReleaseLoss(30659, 6893, 30623, 0));
+  assert(exceedsReleaseLoss(30659, 64, 30623, 0));
+  assert(exceedsReleaseLoss(100, 110, 100, 21));
+  assert(!exceedsReleaseLoss(100, 80, 100, 20));
+  assert(!exceedsReleaseLoss(undefined, 100, 0, 0));
 });

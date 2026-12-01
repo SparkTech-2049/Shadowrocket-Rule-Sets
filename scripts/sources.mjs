@@ -58,7 +58,7 @@ export async function resolveSource(source, previous, now, { download = fetchTex
     if (snapshot.length !== inputCount || hash(textFile(snapshot)) !== inputSha256) {
       throw new Error(`${source.id}: snapshot does not match the previous verified release`);
     }
-    return { ...identity, active, status: 'cached', verified: false, lastRuleChange, inputCount, inputSha256, rules: snapshot };
+    return { ...identity, active, status: 'cached', cachedSince: previous.cachedSince ?? now.toISOString(), verified: false, lastRuleChange, inputCount, inputSha256, rules: snapshot };
   }
   return { ...identity, active: false, status: 'unavailable', verified: false, lastRuleChange: null, inputCount: 0, inputSha256: null, rules: [] };
 }

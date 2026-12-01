@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "sha256": "a9aa2d2c0e6f504309b1c2bd5af03c8cd9bbdb298f72161a93cd8fa9fbe7e52a",
-  "bytes": 1577550,
-  "ruleCount": 30659,
+  "sha256": "13d4e5422c4bdad69d18100af7922ad4f9e008fe900a66ef662d2a6cac2cbecf",
+  "bytes": 1516684,
+  "ruleCount": 29540,
   "localDirectCount": 36,
   "localProxyCount": 28,
   "sources": [
@@ -15,7 +15,7 @@
       "lastRuleChange": "2026-11-27T23:02:46.000Z",
       "inputCount": 30214,
       "inputSha256": "adbed51ec9faa768553ec1ec906e17ae641cd12f8467c4848433bb635e1cf85c",
-      "publishedCount": 28304
+      "publishedCount": 27185
     },
     {
       "id": "blackmatrix7",

@@ -103,7 +103,22 @@ export function mergeRules(direct, localProxy, sources) {
     }
     return { ...source, rules: selected.sort() };
   });
+  // A later source may supply a broader suffix than an earlier source.
+  const suffixes = new Set([...seen].filter(rule => rule.startsWith('DOMAIN-SUFFIX,')));
+  for (const source of proxy) {
+    source.rules = source.rules.filter(rule => {
+      const [type, domain] = rule.split(',');
+      if (!type.startsWith('DOMAIN')) return true;
+      if (type === 'DOMAIN' && suffixes.has(`DOMAIN-SUFFIX,${domain}`)) return false;
+      const parent = domain.slice(domain.indexOf('.') + 1);
+      return !covers(suffixes, `DOMAIN,${parent}`);
+    });
+  }
   return { direct, own, proxy };
+}
+
+export function exceedsReleaseLoss(previousCount, nextCount, previousProxyCount, lostProxyCount) {
+  return nextCount < (previousCount ?? 0) * 0.8 || lostProxyCount > previousProxyCount * 0.2;
 }
 
 export function renderRules(rules, policy) {

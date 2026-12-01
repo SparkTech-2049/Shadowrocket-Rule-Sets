@@ -1,5 +1,5 @@
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { extractRules, hash, mergeRules, renderRules } from './rules.mjs';
+import { appendFile, mkdir, readFile, writeFile } from 'node:fs/promises';
+import { covers, exceedsReleaseLoss, extractRules, hash, mergeRules, renderRules } from './rules.mjs';
 import { resolveSource, textFile } from './sources.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -38,6 +38,23 @@ try {
     : []);
   const bundle = textFile(['# Shadowrocket-Rule-Sets v1', ...directLines, ...baseLines, ...sections((rules) => renderRules(rules, 'PROXY'))]);
   const ruleCount = directLines.length + baseLines.length + result.proxy.reduce((sum, item) => sum + item.rules.length, 0);
+  const excluded = Object.fromEntries(fetched.map(source => [source.id,
+    source.rules.filter(rule => rule.startsWith('DOMAIN') && rule.endsWith('.cn')),
+  ]));
+  const summary = [
+    `Rules: ${previous.ruleCount ?? 0} → ${ruleCount}`,
+    ...fetched.map(source => `- ${source.id}: ${source.status}; .cn filtered: ${excluded[source.id].length}` +
+      (source.cachedSince ? `; cached since ${source.cachedSince.slice(0, 10)}` : '')),
+  ];
+  const oldRules = previous.ruleCount ? extractRules(await read('dist/proxy.list'), 'local') : [];
+  const published = new Set([...result.own, ...result.proxy.flatMap(source => source.rules)]);
+  const lost = oldRules.filter(rule => !covers(published, rule));
+  const blocked = exceedsReleaseLoss(previous.ruleCount, ruleCount, oldRules.length, lost.length);
+  summary.push(`Previously published proxy rules no longer covered: ${lost.length}`);
+  if (blocked) summary.push(`Release blocked by 20% loss threshold. Examples: ${lost.slice(0, 10).join(', ')}`);
+  console.log(summary.join('\n'));
+  if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, summary.join('\n') + '\n');
+  if (blocked) throw new Error('release loss exceeds 20%');
   if (ruleCount < 50 || Buffer.byteLength(bundle) > 3_000_000) throw new Error('aggregate rule count or file size is out of bounds');
   const manifest = {
     version: 1, sha256: hash(bundle), bytes: Buffer.byteLength(bundle), ruleCount,
@@ -52,6 +69,7 @@ try {
   };
   await Promise.all(['dist/', 'snapshots/'].map((path) => mkdir(new URL(path, root), { recursive: true })));
   await Promise.all([
+    writeFile(new URL('reports/filtered-cn.json', root), JSON.stringify(excluded, null, 2) + '\n'),
     ...Object.entries(files).map(([filename, body]) => writeFile(new URL(`dist/${filename}`, root), body, 'utf8')),
     ...[...snapshots].map(([path, body]) => writeFile(new URL(path, root), body, 'utf8')),
   ]);
