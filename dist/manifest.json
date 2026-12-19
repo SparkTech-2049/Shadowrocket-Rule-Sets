@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "sha256": "000c954eb22a370e8082fcdc213fe83c677ae8683d56062bb1043c54832d2bdb",
-  "bytes": 1516939,
+  "sha256": "588281dd9ebda69108e8b7364b6a0a11e85c496ad5adc92514c5e03eea280ba2",
+  "bytes": 1516928,
   "ruleCount": 29545,
   "localDirectCount": 36,
   "localProxyCount": 28,
@@ -12,9 +12,9 @@
       "license": "CC-BY-SA-4.0",
       "active": true,
       "status": "live",
-      "lastRuleChange": "2026-12-17T23:02:31.000Z",
-      "inputCount": 30219,
-      "inputSha256": "3e8ce7cb6ab0b6b424c8ba69f050f4e37f71a7c7c63bbeb343f896c8ad6b17f7",
+      "lastRuleChange": "2026-12-18T23:02:17.000Z",
+      "inputCount": 30221,
+      "inputSha256": "974b86ec3fdbfb6016ba0a06ddc44598082ca76efbf87ba8ca3909d9642b4e53",
       "publishedCount": 27190
     },
     {
