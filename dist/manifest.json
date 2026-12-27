@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "sha256": "d36d40a369935a2d880d548596e234f4d4fc4e5d10c2719690406f542add4b00",
-  "bytes": 1516974,
-  "ruleCount": 29546,
+  "sha256": "1233778522f26726e117c143ec5f50fd5fbd0ef73489dfae712e45ae26303582",
+  "bytes": 1517705,
+  "ruleCount": 29560,
   "localDirectCount": 36,
   "localProxyCount": 28,
   "sources": [
@@ -12,10 +12,10 @@
       "license": "CC-BY-SA-4.0",
       "active": true,
       "status": "live",
-      "lastRuleChange": "2026-12-25T23:02:27.000Z",
-      "inputCount": 30222,
-      "inputSha256": "27888d972c75463dd0c384dca14d0ea2b045fc49d151794d96cf2d5a85bdc1bf",
-      "publishedCount": 27191
+      "lastRuleChange": "2026-12-26T23:02:24.000Z",
+      "inputCount": 30239,
+      "inputSha256": "d410df8a3cd37045fb4418a2576e4bad3e51c9679cdbea17a14080bb2dd9fb1a",
+      "publishedCount": 27206
     },
     {
       "id": "blackmatrix7",
@@ -26,7 +26,7 @@
       "lastRuleChange": "2026-10-25T20:16:32.000Z",
       "inputCount": 6859,
       "inputSha256": "478d7b088b1f61d9086b28c82a55921e0738912140196c8996550e0a0b8f1b25",
-      "publishedCount": 2291
+      "publishedCount": 2290
     }
   ]
 }

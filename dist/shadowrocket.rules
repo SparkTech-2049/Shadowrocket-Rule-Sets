@@ -2090,6 +2090,7 @@ DOMAIN-SUFFIX,annas-archive.li,PROXY,force-remote-dns
 DOMAIN-SUFFIX,annas-archive.org,PROXY,force-remote-dns
 DOMAIN-SUFFIX,annas-archive.pk,PROXY,force-remote-dns
 DOMAIN-SUFFIX,annas-archive.pm,PROXY,force-remote-dns
+DOMAIN-SUFFIX,anntw.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,anobii.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,anon.inf.tu-dresden.de,PROXY,force-remote-dns
 DOMAIN-SUFFIX,anonfiles.com,PROXY,force-remote-dns
@@ -3977,6 +3978,7 @@ DOMAIN-SUFFIX,businessghana.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,businessinsider.co.id,PROXY,force-remote-dns
 DOMAIN-SUFFIX,businessinsider.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,businessinsider.com.pl,PROXY,force-remote-dns
+DOMAIN-SUFFIX,businessinsider.jp,PROXY,force-remote-dns
 DOMAIN-SUFFIX,businessinsider.nl,PROXY,force-remote-dns
 DOMAIN-SUFFIX,businesskhabar.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,businesslend.com,PROXY,force-remote-dns
@@ -4447,6 +4449,7 @@ DOMAIN-SUFFIX,cdn.xn--b6gac.eu.org,PROXY,force-remote-dns
 DOMAIN-SUFFIX,cdn2.eu.cc,PROXY,force-remote-dns
 DOMAIN-SUFFIX,cdncache.org,PROXY,force-remote-dns
 DOMAIN-SUFFIX,cdndownloadpr.com,PROXY,force-remote-dns
+DOMAIN-SUFFIX,cdns.com.tw,PROXY,force-remote-dns
 DOMAIN-SUFFIX,cdp.org,PROXY,force-remote-dns
 DOMAIN-SUFFIX,cdp1989.org,PROXY,force-remote-dns
 DOMAIN-SUFFIX,cdp1998.org,PROXY,force-remote-dns
@@ -4623,6 +4626,7 @@ DOMAIN-SUFFIX,cherrypimps.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,cherrysave.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,chevrolet.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,chhongbi.org,PROXY,force-remote-dns
+DOMAIN-SUFFIX,chiangraitimes.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,chibanippo.co.jp,PROXY,force-remote-dns
 DOMAIN-SUFFIX,chicagomag.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,chicagoncmtv.com,PROXY,force-remote-dns
@@ -5038,6 +5042,7 @@ DOMAIN-SUFFIX,cnas.org,PROXY,force-remote-dns
 DOMAIN-SUFFIX,cnbeta.com.tw,PROXY,force-remote-dns
 DOMAIN-SUFFIX,cnd.org,PROXY,force-remote-dns
 DOMAIN-SUFFIX,cneisa.xyz,PROXY,force-remote-dns
+DOMAIN-SUFFIX,cnews.com.tw,PROXY,force-remote-dns
 DOMAIN-SUFFIX,cnfilms.net,PROXY,force-remote-dns
 DOMAIN-SUFFIX,cngkfxprime.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,cni.lol,PROXY,force-remote-dns
@@ -11316,6 +11321,7 @@ DOMAIN-SUFFIX,jbo61.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,jbo87.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,jbo878.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,jbo9.com,PROXY,force-remote-dns
+DOMAIN-SUFFIX,jbpress.ismedia.jp,PROXY,force-remote-dns
 DOMAIN-SUFFIX,jbtalks.cc,PROXY,force-remote-dns
 DOMAIN-SUFFIX,jcbl.be,PROXY,force-remote-dns
 DOMAIN-SUFFIX,jcomic-cn.club,PROXY,force-remote-dns
@@ -11694,6 +11700,7 @@ DOMAIN-SUFFIX,kan-be.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,kan-ju.net,PROXY,force-remote-dns
 DOMAIN-SUFFIX,kan-tv.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,kanald.com.tr,PROXY,force-remote-dns
+DOMAIN-SUFFIX,kanaloco.jp,PROXY,force-remote-dns
 DOMAIN-SUFFIX,kangbo.io,PROXY,force-remote-dns
 DOMAIN-SUFFIX,kangfuzhe.org,PROXY,force-remote-dns
 DOMAIN-SUFFIX,kangongyu.com,PROXY,force-remote-dns
@@ -14403,6 +14410,7 @@ DOMAIN-SUFFIX,news.livedoor.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,news.mb.com.ph,PROXY,force-remote-dns
 DOMAIN-SUFFIX,news.mn,PROXY,force-remote-dns
 DOMAIN-SUFFIX,news.nmu.edu,PROXY,force-remote-dns
+DOMAIN-SUFFIX,news.ntv.co.jp,PROXY,force-remote-dns
 DOMAIN-SUFFIX,news.shijiezhou.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,news.siteintelgroup.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,news.telegraf.com.ua,PROXY,force-remote-dns
@@ -16335,6 +16343,7 @@ DOMAIN-SUFFIX,presentationzen.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,presentdangerchina.org,PROXY,force-remote-dns
 DOMAIN-SUFFIX,president-ksgov.net,PROXY,force-remote-dns
 DOMAIN-SUFFIX,president.ir,PROXY,force-remote-dns
+DOMAIN-SUFFIX,president.jp,PROXY,force-remote-dns
 DOMAIN-SUFFIX,presidentlee.tw,PROXY,force-remote-dns
 DOMAIN-SUFFIX,presikheaven.nl,PROXY,force-remote-dns
 DOMAIN-SUFFIX,press.org,PROXY,force-remote-dns
@@ -18259,6 +18268,7 @@ DOMAIN-SUFFIX,slimbrowser.net,PROXY,force-remote-dns
 DOMAIN-SUFFIX,sliven.net,PROXY,force-remote-dns
 DOMAIN-SUFFIX,slixa.ch,PROXY,force-remote-dns
 DOMAIN-SUFFIX,slixa.com,PROXY,force-remote-dns
+DOMAIN-SUFFIX,slownews.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,sltrib.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,slushpool.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,slutinspection.com,PROXY,force-remote-dns
@@ -18277,6 +18287,7 @@ DOMAIN-SUFFIX,smallwarsjournal.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,smart3x.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,smartappsapk.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,smartdnsproxy.com,PROXY,force-remote-dns
+DOMAIN-SUFFIX,smartnews.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,smartproxy.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,smarturl.it,PROXY,force-remote-dns
 DOMAIN-SUFFIX,smartvalor.com,PROXY,force-remote-dns
@@ -19024,6 +19035,7 @@ DOMAIN-SUFFIX,taiwannews.com.tw,PROXY,force-remote-dns
 DOMAIN-SUFFIX,taiwanplus.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,taiwans.tw,PROXY,force-remote-dns
 DOMAIN-SUFFIX,taiwant1.sportsbet.io,PROXY,force-remote-dns
+DOMAIN-SUFFIX,taiwantimes.com.tw,PROXY,force-remote-dns
 DOMAIN-SUFFIX,taiwantoday.tw,PROXY,force-remote-dns
 DOMAIN-SUFFIX,taiwantp.net,PROXY,force-remote-dns
 DOMAIN-SUFFIX,taiwantt.org.tw,PROXY,force-remote-dns
@@ -19076,6 +19088,7 @@ DOMAIN-SUFFIX,tapinto.net,PROXY,force-remote-dns
 DOMAIN-SUFFIX,taptap.io,PROXY,force-remote-dns
 DOMAIN-SUFFIX,tardigrade.io,PROXY,force-remote-dns
 DOMAIN-SUFFIX,tareasplus.com,PROXY,force-remote-dns
+DOMAIN-SUFFIX,taronews.tw,PROXY,force-remote-dns
 DOMAIN-SUFFIX,tarot.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,tarpit.fun,PROXY,force-remote-dns
 DOMAIN-SUFFIX,tarteel.ai,PROXY,force-remote-dns
@@ -19285,7 +19298,9 @@ DOMAIN-SUFFIX,tgtube.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,th-cam.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,th7777.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,thaichix.com,PROXY,force-remote-dns
+DOMAIN-SUFFIX,thaiexaminer.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,thailandacademy.com,PROXY,force-remote-dns
+DOMAIN-SUFFIX,thaipbsworld.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,thaipornhd.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,thaipublica.org,PROXY,force-remote-dns
 DOMAIN-SUFFIX,thaiswinger.com,PROXY,force-remote-dns
@@ -20388,6 +20403,7 @@ DOMAIN-SUFFIX,twylah.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,tx.me,PROXY,force-remote-dns
 DOMAIN-SUFFIX,tx2600.net,PROXY,force-remote-dns
 DOMAIN-SUFFIX,tx9993.com,PROXY,force-remote-dns
+DOMAIN-SUFFIX,txbiz.tv-tokyo.co.jp,PROXY,force-remote-dns
 DOMAIN-SUFFIX,txoxvnwbpv.629659.xyz,PROXY,force-remote-dns
 DOMAIN-SUFFIX,txt.fyi,PROXY,force-remote-dns
 DOMAIN-SUFFIX,txt99.com,PROXY,force-remote-dns
@@ -22821,7 +22837,6 @@ DOMAIN-SUFFIX,www.ccrt.cc,PROXY,force-remote-dns
 DOMAIN-SUFFIX,www.ccu.edu.tw,PROXY,force-remote-dns
 DOMAIN-SUFFIX,www.ccworld.us,PROXY,force-remote-dns
 DOMAIN-SUFFIX,www.cdinesh.in,PROXY,force-remote-dns
-DOMAIN-SUFFIX,www.cdns.com.tw,PROXY,force-remote-dns
 DOMAIN-SUFFIX,www.cdu.de,PROXY,force-remote-dns
 DOMAIN-SUFFIX,www.cehs.net,PROXY,force-remote-dns
 DOMAIN-SUFFIX,www.centermold.com.tw,PROXY,force-remote-dns
@@ -23999,7 +24014,6 @@ DOMAIN-SUFFIX,www.kahnmacau.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,www.kaizty.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,www.kaka1234.net,PROXY,force-remote-dns
 DOMAIN-SUFFIX,www.kalaoke.com.tw,PROXY,force-remote-dns
-DOMAIN-SUFFIX,www.kanaloco.jp,PROXY,force-remote-dns
 DOMAIN-SUFFIX,www.kangrong.com.tw,PROXY,force-remote-dns
 DOMAIN-SUFFIX,www.kanjukumania.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,www.kanunu8.com,PROXY,force-remote-dns
@@ -26638,6 +26652,7 @@ DOMAIN-SUFFIX,yogaporn.net,PROXY,force-remote-dns
 DOMAIN-SUFFIX,yogasku.ng,PROXY,force-remote-dns
 DOMAIN-SUFFIX,yogichen.org,PROXY,force-remote-dns
 DOMAIN-SUFFIX,yokeup.net,PROXY,force-remote-dns
+DOMAIN-SUFFIX,yomiuri.co.jp,PROXY,force-remote-dns
 DOMAIN-SUFFIX,yongxiaoran.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,yoogirls.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,yoox.com,PROXY,force-remote-dns
@@ -29505,7 +29520,6 @@ DOMAIN-SUFFIX,yingsuoss.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,yinlei.org,PROXY,force-remote-dns
 DOMAIN-SUFFIX,yobt.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,yolasite.com,PROXY,force-remote-dns
-DOMAIN-SUFFIX,yomiuri.co.jp,PROXY,force-remote-dns
 DOMAIN-SUFFIX,yong.hu,PROXY,force-remote-dns
 DOMAIN-SUFFIX,youdontcare.com,PROXY,force-remote-dns
 DOMAIN-SUFFIX,youlucky.com,PROXY,force-remote-dns
