@@ -57,8 +57,8 @@
       "path": "sr_proxy_list.module",
       "url": "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_proxy_list.module",
       "format": "shadowrocket-conf",
-      "inputSha256": "de79228ffacc710af753e075d9a318ba9543405282928d891e276a145551bc2c",
-      "lastRuleChange": "2026-12-21T01:29:14Z",
+      "inputSha256": "13fed7f9e875235cce46f08c3af975c30161ce79f005272495d855153eef3ca6",
+      "lastRuleChange": "2026-12-28T02:17:48Z",
       "sources": [
         "crazy-max/windowsspyblocker",
         "felixonmars/dnsmasq-china-list",
@@ -67,10 +67,10 @@
         "v2fly/domain-list-community"
       ],
       "coverage": {
-        "inputCount": 26929,
+        "inputCount": 26972,
         "conflictsWithDirect": 72,
-        "alreadyCoveredOrRedundant": 6614,
-        "additionalRules": 20243,
+        "alreadyCoveredOrRedundant": 6652,
+        "additionalRules": 20248,
         "examples": [
           "DOMAIN,1password.drift.click",
           "DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net",
